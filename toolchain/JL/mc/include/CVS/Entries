@@ -1,0 +1,59 @@
+/_ansi.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/a.out.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/ansidecl.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/ar.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/assert.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/bytesex.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/ctype.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/dirent.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/dos.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/endian.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/errno.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/fcntl.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/features.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/getopt.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/grp.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/limits.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/malloc.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/math.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/memory.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/mntent.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/netdb.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/paths.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/pwd.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/regexp.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/regmagic.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/search.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/setjmp.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/signal.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/signal.h.save/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/stdarg.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/stddef.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/stdio.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/stdlib.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/string.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/strings.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/syscall.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/syslog.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/termcap.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/termio.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/termios.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/time.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/unistd.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/utime.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/utmp.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/varargs.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/wait.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/waitflags.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+/waitstatus.h/1.1.1.1/Mon Sep 10 07:43:47 2001//
+D/arpa////
+D/asm////
+D/bsd////
+D/gnu////
+D/linux////
+D/m68k////
+D/machine////
+D/net////
+D/netinet////
+D/rpc////
+D/sys////

@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 Kaustuv
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Scope of this license
+-------------------------------------------------------------------------------
+
+The MIT license above covers the original work in this repository:
+the build scripts (build_fw.bat, fw_tool.bat), the flash tool
+(flasher/jl_flasher.py), the helper tools in tools/ (make_custom_fw.py,
+make_tone.py, jlimg.py and the other scripts), the documentation (README.md,
+docs/) and the custom changes marked "custom:" in the SDK source.
+
+Third-party components keep their own licenses and are NOT covered by the
+MIT license above:
+
+  - flasher/uboot_tool/        jl-uboot-tool by Andrey Grigoryev (kagaimiq),
+                               MIT License (see flasher/uboot_tool/LICENSE)
+  - tools/ffmpeg/              FFmpeg (gyan.dev build), GPL v3
+                               (see tools/ffmpeg/ffmpeg.exe.LICENSE)
+  - toolchain/make/            GNU Make (MinGW-w64 build), GPL v3
+  - toolchain/JL/              JieLi toolchain, proprietary
+                               (Zhuhai JieLi Technology), based on LLVM/Clang
+  - sdk/                       JieLi AC696N SDK (AC696N_V160), proprietary
+                               (Zhuhai JieLi Technology), apart from the
+                               custom changes described above
+
+See the "Credits" section of README.md for the full list.
